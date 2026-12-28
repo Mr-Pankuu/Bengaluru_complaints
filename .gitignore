@@ -1,0 +1,8 @@
+Data/
+DOC's/
+.vscode/
+.env
+.ipynb_checkpoints/
+*.csv
+*.csv.gz
+*.parquet
